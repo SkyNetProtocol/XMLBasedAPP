@@ -7,8 +7,10 @@ import android.view.View
 import android.view.ViewGroup
 import com.project.d2.R
 import com.project.d2.databinding.FragmentProductsBinding
+import dagger.hilt.android.AndroidEntryPoint
 
 
+@AndroidEntryPoint
 class ProductsFragment : Fragment() {
 
     private var _binding : FragmentProductsBinding? = null

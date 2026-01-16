@@ -17,20 +17,11 @@ class ProductsViewModel @Inject constructor(
 ): ViewModel() {
 
 
-
-
-
     fun addProduct(products: Products){
         viewModelScope.launch {
             repository.addProduct(products)
         }
     }
-
-
-
-
-
-
 
 
 }
