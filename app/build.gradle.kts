@@ -47,6 +47,7 @@ dependencies {
         implementation(libs.androidx.appcompat)
         implementation(libs.material)
         implementation(libs.androidx.constraintlayout)
+        implementation("androidx.fragment:fragment-ktx:1.8.5")
 
         // Lifecycle
         implementation(libs.androidx.activity.ktx)
